@@ -1,0 +1,6 @@
+installed: 
+    express
+    sequiler
+    dotenv
+    jsonwebtoken
+    
